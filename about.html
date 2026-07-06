@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="Assect/Css/style.css">
+
+
+    <!-- Bootstrap Cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!-- F CND -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body>
+
+    <!-- Header Top Section -->
+    <div class="bg-dark text-white py-2">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center flex-wrap">
+
+                <!-- Left Side -->
+                <div>
+                    <span class="me-3">
+                        <i class="bi bi-envelope-fill"></i> info@example.com
+                    </span>
+                    <span class="devider"></span>
+                    <span>
+                        <i class="bi bi-telephone-fill"></i> +880 17000000000
+                    </span>
+                </div>
+
+                <!-- Right Side -->
+                <div>
+                    <a href="./reservation.html" class="text-white text-decoration-none me-3">Reservation</a>
+                    <a href="./login.html" class="text-white text-decoration-none me-3">Login</a>
+                    <a href="./singup.html" class="text-white text-decoration-none me-3">Register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Top Section End -->
+
+    <!-- Navigation Section -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top ">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold text-danger" href="./home.html">
+                MTI
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <!-- Left Menu -->
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./menu.html">Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./reservation.html">Reservation</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./Contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Right Menu -->
+                <div>
+                    <a href="./login.html" class="btn btn-outline-primary me-2">Login</a>
+                    <a href="./singup.html" class="btn text-decoration-none me-2 bg-danger">Register</a>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <nav aria-label="breadcrumb" class="bg-light py-3">
+        <div class="container">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="home.html">Home</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    About Us
+                </li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- About Hero -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+                    <img src="./Assect/Img/images (1).jfif" class="img-fluid rounded shadow" alt="Restaurant">
+                </div>
+
+                <div class="col-lg-6">
+                    <h2 class="fw-bold">About Our Restaurant</h2>
+                    <p class="text-muted">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum dolore earum odio ipsa alias? Necessitatibus rerum ad ipsum, molestias et neque incidunt quae quia nobis aperiam suscipit ducimus assumenda perspiciatis.
+                    </p>
+
+                    <p class="text-muted">
+                        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi voluptatem odio voluptatum doloribus dolorum ipsa eligendi magni, porro sit esse!
+                    </p>
+
+                    <a href="menu.html" class="btn btn-warning">
+                        Explore Our Menu
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-5 bg-light">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2>Our Story</h2>
+                <p class="text-muted">
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Magnam, vero.
+                </p>
+            </div>
+
+            <p class="text-center">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro obcaecati recusandae ea aliquid a repudiandae suscipit voluptatum beatae, voluptatibus sapiente!
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2>Why Choose Us</h2>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm h-100">
+                        <div class="card-body">
+                            <i class="fa-solid fa-spray-can-sparkles" style="font-size: 60px ;"></i>
+                            <h4 class="pt-3">Fresh Ingredients</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm h-100">
+                        <div class="card-body">
+                            <i class="fa-solid fa-spray-can-sparkles" style="font-size: 60px ;"></i>
+                            <h4 class="pt-3">Fresh Ingredients</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur..</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card text-center shadow-sm h-100">
+                        <div class="card-body">
+                            <i class="fa-solid fa-spray-can-sparkles" style="font-size: 60px ;"></i>
+                            <h4 class="pt-3">Fresh Ingredients</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="py-5 bg-light">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2>Meet Our Team</h2>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card text-center shadow">
+                        <img src="Assect/Img/grt.png" class="card-img-top" alt="Chef">
+                        <div class="card-body">
+                            <h5>John Smith</h5>
+                            <p class="text-muted">Head Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card text-center shadow">
+                        <img src="Assect/Img/pngt.png" class="card-img-top" alt="Chef">
+                        <div class="card-body">
+                            <h5>Emily Brown</h5>
+                            <p class="text-muted">Sous Chef</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card text-center shadow">
+                        <img src="./Assect/Img/sdwe.png" class="card-img-top" alt="Chef">
+                        <div class="card-body">
+                            <h5>Michael Lee</h5>
+                            <p class="text-muted">Restaurant Manager</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="py-5 text-center">
+        <div class="container">
+
+            <h2>Visit Us Today</h2>
+
+            <p class="text-muted">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi, nesciunt.
+            </p>
+
+            <a href="reservation.html" class="btn btn-warning">
+                Book a Table
+            </a>
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <!-- Big Footer Section -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+
+            <div class="row">
+
+                <!-- Restaurant Info -->
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold">MTI</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vitae eveniet molestiae hic illum
+                        voluptates perferendis qui eaque aut eius quibusdam!
+                    </p>
+                    <p><strong>Address:</strong> Dhaka, Bangladesh</p>
+                    <p><strong>Phone:</strong> +880 170000000000000</p>
+                    <p><strong>Email:</strong> info@example.com</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold">Quick Links</h4>
+                    <ul class="list-unstyled">
+                        <li><a href="./home.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="./menu.html" class="text-white text-decoration-none">Menu</a></li>
+                        <li><a href="./reservation.html" class="text-white text-decoration-none">Reservation</a></li>
+                        <li><a href="./about.html" class="text-white text-decoration-none">About Us</a></li>
+                        <li><a href="./Contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Opening Timings & Social Media -->
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold">Opening Hours</h4>
+                    <p>Monday - Friday: 10:00 AM - 10:00 PM</p>
+                    <p>Saturday - Sunday: 11:00 AM - 11:30 PM</p>
+
+                    <h5 class="mt-4">Follow Us</h5>
+                    <a href="#" class="text-white fs-4 me-3">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" class="text-white fs-4 me-3">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" class="text-white fs-4 me-3">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" class="text-white fs-4">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+
+
+    <!-- footer bottom -->
+    <div class="bg-danger text-white text-center py-3">
+        <div class="container">
+
+            <small>
+                &copy 2026 Restaurant. All Rights Reserved. By Nazmul
+
+            </small>
+            <p id="demo"></p>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <!-- Bootstrap Js Cdn  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+
+    <!--  JS External file -->
+    <script src="./Assect/js/index.js"></script>
+
+</body>
+
+</html>

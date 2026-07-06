@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Top Header css */
+.navbar-nav .nav-item .nav-link{
+    color: rgb(0, 0, 0);
+    transition: .3s;
+    
+}
+.navbar-nav .nav-item .nav-link:hover{
+    color: rgb(255, 6, 6);
+    transform: scale(1.1);
+}
+
+/* < Slider */
+.carousel-item , .slider-img{
+    height: 550px;
+    width: 100%;
+}
+
+.card-img-top{
+    height: 220px;
+}
+
+
+/* Dish Image Section */
+.zoom-img {
+    transition: transform .4s ease;
+}
+
+.zoom-img:hover {
+    transform: scale(1.15);
+}
+.card .dish-img{
+    height: 550px;
+}
+
+

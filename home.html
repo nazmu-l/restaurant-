@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="Assect/Css/style.css">
+    
+
+    <!-- Bootstrap Cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!-- F CND -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body>
+
+    <!-- Header Top Section -->
+    <div class="bg-dark text-white py-2">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center flex-wrap">
+
+                <!-- Left Side -->
+                <div>
+                    <span class="me-3">
+                        <i class="bi bi-envelope-fill"></i> info@example.com
+                    </span>
+                    <span class="devider"></span>
+                    <span>
+                        <i class="bi bi-telephone-fill"></i> +880 17000000000
+                    </span>
+                </div>
+
+                <!-- Right Side -->
+                <div>
+                    <a href="./reservation.html" class="text-white text-decoration-none me-3">Reservation</a>
+                    <a href="./login.html" class="text-white text-decoration-none me-3">Login</a>
+                    <a href="./singup.html" class="text-white text-decoration-none me-3">Register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Top Section End -->
+
+    <!-- Navigation Section -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top ">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold text-danger" href="./home.html">
+                MTI
+            </a>
+
+            <!-- Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <!-- Left Menu -->
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./menu.html">Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./reservation.html">Reservation</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="./Contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Right Menu -->
+                <div>
+                    <a href="./login.html" class="btn btn-outline-primary me-2">Login</a>
+                    <a href="./singup.html" class="btn text-decoration-none me-2 bg-danger">Register</a>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Banner Section -->
+    <div id="bannerSlider" class="carousel slide" data-bs-ride="carousel">
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#bannerSlider" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#bannerSlider" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#bannerSlider" data-bs-slide-to="2"></button>
+        </div>
+
+        <!-- Slider -->
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img  src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600" class="d-block  slider-img"
+                    style="height:600px; object-fit:cover;" alt="Food">
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                    <h1 class="fw-bold">Delicious Food</h1>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <a href="./reservation.html" class="btn btn-warning btn-lg w-50 mx-auto">Book a Table</a>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600" class="d-block  slider-img"
+                    style="height:600px; object-fit:cover;" alt="Restaurant">
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                    <h1 class="fw-bold">Best Restaurant</h1>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <a href="./reservation.html" class="btn btn-warning btn-lg w-50 mx-auto">Book a Table</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600" class="d-block slider-img"
+                    style="height:600px; object-fit:cover;" alt="Dinner">
+                <div class="carousel-caption d-flex flex-column justify-content-center h-100">
+                    <h1 class="fw-bold">Quality Dining</h1>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <a href="./reservation.html" class="btn btn-warning btn-lg w-50 mx-auto">Book a Table</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#bannerSlider" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#bannerSlider" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+
+
+    <!-- Special Dishes Section -->
+    <section class="py-5">
+        <div class="container">
+    
+            <!-- Section Title -->
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Special Dishes</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo, officia..</p>
+            </div>
+
+            <div class="row">
+    
+                <!-- Card 1 -->
+                <div class="col-md-3 mb-4">
+                    <div class="card shadow">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" class="card-img-top"
+                            alt="Pizza">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Cheese Pizza</h4>
+                            <p class="card-text">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                            </p>
+                            <h5 class="text-danger">$12.99</h5>
+                            <a href="#" class="btn btn-warning">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Card 2 -->
+                <div class="col-md-3 mb-4">
+                    <div class="card shadow">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600" class="card-img-top"
+                            alt="Burger">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Chicken Burger</h4>
+                            <p class="card-text">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                            </p>
+                            <h5 class="text-danger">$9.99</h5>
+                            <a href="#" class="btn btn-warning">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Card 3 -->
+                <div class="col-md-3 mb-4">
+                    <div class="card shadow">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" class="card-img-top"
+                            alt="Pasta">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Italian Pasta</h4>
+                            <p class="card-text">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                            </p>
+
+                            <h5 class="text-danger">$14.99</h5>
+                            <a href="#" class="btn btn-warning">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-3 mb-4">
+                    <div class="card shadow">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" class="card-img-top"
+                            alt="Pasta">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Italian Pasta</h4>
+                            <p class="card-text">
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                            </p>
+
+                            <h5 class="text-danger">$14.99</h5>
+                            <a href="#" class="btn btn-warning">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+    
+            </div>
+    
+        </div>
+    </section>
+
+
+
+    <!-- Chef's Recommendation Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+    
+            <!-- Section Title -->
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Chef's Recommendation</h2>
+                <p>Our chef's favorite dishes, specially prepared for you.</p>
+            </div>
+    
+            <div class="row">
+    
+                <!-- Meal 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" class="card-img-top"
+                            alt="Grilled Steak">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Grilled Steak</h4>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Meal 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" class="card-img-top"
+                            alt="Cheese Pizza">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Cheese Pizza</h4>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Meal 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card border-0 shadow">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600" class="card-img-top"
+                            alt="Chicken Burger">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Chicken Burger</h4>
+                        </div>
+                    </div>
+                </div>
+    
+            </div>
+    
+        </div>
+    </section>
+
+    <!-- Customer Testimonials Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+    
+            <!-- Section Title -->
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Customer Testimonials</h2>
+                <p>What our happy customers say about us.</p>
+            </div>
+    
+            <div class="row">
+    
+                <!-- Testimonial 1 -->
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow h-100">
+                        <div class="card-body text-center">
+                            <img src="https://i.pravatar.cc/100?img=1" class="rounded-circle mb-3" alt="Customer"
+                                width="80">
+                            <h5 class="card-title">John Smith</h5>
+                            <p class="text-warning">★★★★★</p>
+                            <p class="card-text">
+                                "The food was absolutely delicious and the service was excellent.
+                                I highly recommend this restaurant!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+    
+                <!-- Testimonial 2 -->
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow h-100">
+                        <div class="card-body text-center">
+                            <img src="https://i.pravatar.cc/100?img=5" class="rounded-circle mb-3" alt="Customer"
+                                width="80">
+                            <h5 class="card-title">Sarah Johnson</h5>
+                            <p class="text-warning">★★★★★</p>
+                            <p class="card-text">
+                                "Amazing atmosphere, friendly staff, and the dishes were fresh
+                                and full of flavor. I'll definitely come back!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+    
+            </div>
+    
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription Section -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+    
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+    
+                    <h2 class="fw-bold">Subscribe to Our Newsletter</h2>
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo necessitatibus obcaecati.
+                    </p>
+    
+                    <form class="row g-2 justify-content-center mt-4">
+                        <div class="col-md-8">
+                            <input type="email" class="form-control form-control-lg" placeholder="Enter your email address"
+                                required>
+                        </div>
+    
+                        <div class="col-md-3 d-grid">
+                            <button type="submit" class="btn btn-warning btn-lg">
+                                Subscribe
+                            </button>
+                        </div>
+                    </form>
+    
+                </div>
+            </div>
+    
+        </div>
+    </section>
+
+
+
+
+    <!-- Big Footer Section -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container">
+    
+            <div class="row">
+    
+                <!-- Restaurant Info -->
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold">MTI</h4>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vitae eveniet molestiae hic illum voluptates perferendis qui eaque aut eius quibusdam!
+                    </p>
+                    <p><strong>Address:</strong> Dhaka, Bangladesh</p>
+                    <p><strong>Phone:</strong> +880 170000000000000</p>
+                    <p><strong>Email:</strong> info@example.com</p>
+                </div>
+    
+                <!-- Quick Links -->
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold">Quick Links</h4>
+                    <ul class="list-unstyled">
+                        <li><a href="./home.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="./menu.html" class="text-white text-decoration-none">Menu</a></li>
+                        <li><a href="./reservation.html" class="text-white text-decoration-none">Reservation</a></li>
+                        <li><a href="./about.html" class="text-white text-decoration-none">About Us</a></li>
+                        <li><a href="./Contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Opening Timings & Social Media -->
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold">Opening Hours</h4>
+                    <p>Monday - Friday: 10:00 AM - 10:00 PM</p>
+                    <p>Saturday - Sunday: 11:00 AM - 11:30 PM</p>
+    
+                    <h5 class="mt-4">Follow Us</h5>
+                    <a href="#" class="text-white fs-4 me-3">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+    
+                    <a href="#" class="text-white fs-4 me-3">
+                    <i class="fa-brands fa-instagram"></i>
+                    </a>
+    
+                    <a href="#" class="text-white fs-4 me-3">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+    
+                    <a href="#" class="text-white fs-4">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+    
+            </div>
+    
+        </div>
+    </footer>
+
+<!-- footer bottom -->
+    <div class="bg-danger text-white text-center py-3">
+        <div class="container">
+
+            <small>
+                &copy 2026 Restaurant. All Rights Reserved. By Nazmul
+
+            </small>
+            <p id="demo"></p>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Bootstrap Js Cdn  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+
+    <!--  JS External file -->
+    <script src="./Assect/js/index.js"></script>
+
+</body>
+
+</html>
